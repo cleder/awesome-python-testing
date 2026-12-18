@@ -62,6 +62,7 @@ Collection of awesome Python resources for testing and generating test data.
 
 - [deal](https://github.com/life4/deal) - Design by contract for Python with static checker and test generation.
 - [icontract](https://github.com/Parquery/icontract) - Design-by-contract in Python3 with informative violation messages and inheritance.
+- [MorphProof](https://github.com/nazeeh111/MorphProof) - Differential testing and minimized counterexample replay for numerical Python-to-Rust rewrites.
 - [pact-python](https://github.com/pact-foundation/pact-python) - Python version of Pact. Enables consumer driven contract testing, providing a mock service and DSL for the consumer project, and interaction playback and verification for the service provider project.
 
 ## Fake Data
