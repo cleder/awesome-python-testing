@@ -150,6 +150,7 @@ Collection of awesome Python resources for testing and generating test data.
 - [Mutatest](https://github.com/EvanKepner/mutatest) - Python mutation testing.
 - [Mutmut](https://github.com/boxed/mutmut) - is a mutation testing system for Python, with a strong focus on ease of use.
 - [MutPy](https://github.com/mutpy/mutpy) - MutPy is a mutation testing tool for Python 3.x source code
+- [seeitfail](https://github.com/Marshal-GG/seeitfail) - Mutation testing with mutants you write: each spec names one exact edit, the command that should catch it and the failure it must show.
 - [xmutant.py](https://github.com/vrthra/xmutant.py) - Python 3.6 bytecode based mutation analysis framework
 
 ## Object Factories
