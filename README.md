@@ -62,6 +62,7 @@ Collection of awesome Python resources for testing and generating test data.
 
 - [deal](https://github.com/life4/deal) - Design by contract for Python with static checker and test generation.
 - [icontract](https://github.com/Parquery/icontract) - Design-by-contract in Python3 with informative violation messages and inheritance.
+- [MorphProof](https://github.com/nazeeh111/MorphProof) - Differential testing and minimized counterexample replay for numerical Python-to-Rust rewrites.
 - [pact-python](https://github.com/pact-foundation/pact-python) - Python version of Pact. Enables consumer driven contract testing, providing a mock service and DSL for the consumer project, and interaction playback and verification for the service provider project.
 
 ## Fake Data
@@ -71,6 +72,7 @@ Collection of awesome Python resources for testing and generating test data.
 - [fake2db](https://github.com/emirozer/fake2db) - Fake database generator.
 - [genuine-fake](https://github.com/xeroxzen/genuine-fake) - Genuine Fake means an imitation of a (usually) valuable object that is so good that it is, to all intents and purposes, identical.
 - [mimesis](https://github.com/lk-geimfari/mimesis) - A Python library that helps you generate fake data.
+- [Mock Jutsu](https://github.com/altansayan/mock-jutsu-api) - Checksum-valid financial and identity test data generator (IBAN MOD-97, Luhn cards, TCKN, ISIN), plus real registered BIC/SWIFT codes - unlike format-only fakers, every value passes real validation.
 - [radar](https://pypi.org/project/radar) - Generate random datetime / time.
 
 ## Fixtures
@@ -79,10 +81,12 @@ Collection of awesome Python resources for testing and generating test data.
 - [pytest-deadfixtures](https://github.com/jllorencetti/pytest-deadfixtures) - A simple plugin to list unused or duplicated fixtures in a pytest suite.
 - [pytest-mysql](https://github.com/ClearcodeHQ/pytest-mysql) - A pytest plugin, that enables you to test your code that relies on a running MySQL Database. It allows you to specify fixtures for MySQL process and client.
 - [pytest-rabbitmq](https://github.com/ClearcodeHQ/pytest-rabbitmq) - A pytest plugin, that enables you to test your code that relies on a running RabbitMQ server. It allows you to specify fixtures for RabbitMQ server and client.
+- [testcontainers-python](https://github.com/testcontainers/testcontainers-python) - Spin up real Docker containers (databases, brokers, etc.) as disposable test fixtures.
 
 ## LLM & MCP Testing
 
 - [agent-convergence-scorer](https://github.com/hermes-labs-ai/agent-convergence-scorer) - A CLI and Python library that scores how lexically similar N agent or LLM outputs are: exact-match rate, Jaccard token overlap, divergence point, and a composite convergence score over any list of runs. An eval primitive for measuring reproducibility and fan-out collapse. Zero deps.
+- [agentest](https://github.com/srpadmanabhuni/agentest) - Offline, deterministic agentic evals for AI agents: tests of OpenTelemetry GenAI traces, A2A AgentCards and MCP tool lists, with no LLM judge.
 - [mcp-doctor](https://github.com/vishalhabib99/mcp-doctor) - Lints the source of MCP servers for problems with tool definitions, error handling and security, and fuzzes running servers. On PyPI as `mcp-server-lint`.
 - [mcp-server-fuzzer](https://github.com/Agent-Hellboy/mcp-server-fuzzer) - A comprehensive fuzzing tool designed specifically for testing Model Context Protocol (MCP) servers. It supports both tool argument fuzzing and protocol type fuzzing across multiple transport protocols.
 - [mcpscore](https://github.com/mcp-box/mcpscore) - Audits a running MCP server and scores it 0-100 for protocol conformance, tool and schema quality, and security posture, with a suggested fix for every failed check. Deterministic, runs from the CLI or as a GitHub Action with SARIF output. MIT.
@@ -147,6 +151,7 @@ Collection of awesome Python resources for testing and generating test data.
 - [Mutatest](https://github.com/EvanKepner/mutatest) - Python mutation testing.
 - [Mutmut](https://github.com/boxed/mutmut) - is a mutation testing system for Python, with a strong focus on ease of use.
 - [MutPy](https://github.com/mutpy/mutpy) - MutPy is a mutation testing tool for Python 3.x source code
+- [seeitfail](https://github.com/Marshal-GG/seeitfail) - Mutation testing with mutants you write: each spec names one exact edit, the command that should catch it and the failure it must show.
 - [xmutant.py](https://github.com/vrthra/xmutant.py) - Python 3.6 bytecode based mutation analysis framework
 
 ## Object Factories
@@ -175,6 +180,7 @@ Collection of awesome Python resources for testing and generating test data.
 
 - [curlify3](https://github.com/shpaker/curlify3) - Turns HTTP requests from requests, httpx and other Python clients into ready-to-run curl commands for debugging. Ships a pytest plugin that attaches them to the reports of failing tests and a Robot Framework library that writes them to the test log.
 - [pytest-cloudreport](https://github.com/ahmad212o/pytest-cloudreport) - A pytest plugin that automatically detects flaky tests, tracks CI stability over time, and generates a self-contained HTML report with an optional cloud dashboard for team visibility.
+- [pytest-glow-report](https://github.com/godhiraj-code/pytest-glow-report) - Writes HTML and JSON pytest reports and keeps run history in SQLite.
 - [pytest-html-plus](https://github.com/reporterplus/pytest-html-plus) - Get a self-contained, actionable, easy-to-read single page HTML unified reports summarizing all your test results. Detect flaky tests.
 
 ## Rest API Testing
@@ -204,6 +210,7 @@ Collection of awesome Python resources for testing and generating test data.
 
 - [ApprovalTests](https://github.com/approvals/ApprovalTests.Python) - work by comparing the test results to a golden master.
 - [inline-snapshot](https://github.com/15r10nk/inline-snapshot/) - a pytest plugin that boosts efficiency when writing tests by generating code with the expected values and simplifies snapshot tests with pytest.
+- [nightward](https://github.com/LunenLabs/nightward) - a pytest plugin and CLI that captures behavior as JSON snapshots, has a human approve them once, and then fails the gate on any change (for example one made by an AI coding agent) until a human approves it. Lists every moved behavior grouped by feature. MIT.
 - [SnapshotTest](https://github.com/syrusakbary/snapshottest) - is a way to test your APIs without writing actual test cases.
 - [syrupy](https://github.com/tophat/syrupy) - is a zero-dependency pytest snapshot plugin. It enables developers to write tests which assert immutability of computed results.
 - [VCR.py](https://github.com/kevin1024/vcrpy) - Record and replay HTTP interactions on your tests.
@@ -214,6 +221,7 @@ Collection of awesome Python resources for testing and generating test data.
 - [pytest-deltatest](https://github.com/deltatest-org/pytest-deltatest) - Run only the tests affected by your code changes using SQLite-based coverage mappings, optimized for local pre-commit workflows.
 - [pytest-picked](https://github.com/anapaulagomes/pytest-picked) - Run only tests from modified test files, or run tests from modified test files first, followed by all unmodified tests
 - [pytest-testmon](https://github.com/tarpas/pytest-testmon) - Selects tests affected by changed files. Continuous test runner when used with pytest-watch.
+- [pytest-tia](https://github.com/breadMSA/pytest-tia) - Run only the tests affected by a change, using function-level coverage maps that also track non-Python file dependencies.
 - [Awesome pytest speedup](https://github.com/zupo/awesome-pytest-speedup) - A checklist of best practices to speed up your pytest suite.
 
 ## Static Checks
@@ -266,9 +274,12 @@ Collection of awesome Python resources for testing and generating test data.
 
 ## Tools
 
+- [checkwash](https://github.com/taipei49314/checkwash) - A local, no-LLM Python CLI that flags weakened tests and CI checks in a Git diff, such as loosened asserts, skipped tests, and relaxed CI config.
 - [CrossHair](https://github.com/pschanely/CrossHair) - An analysis tool for Python that blurs the line between testing and type systems.
 - [csv-quality-gate](https://github.com/hermes-labs-ai/csv-quality-gate) - A Python CLI that checks CSV test datasets and pipeline inputs for missing columns, empty cells, and duplicate rows, with configurable rules and CI exit codes.
+- [dead-tests](https://github.com/dylanpulver/dead-tests) - Finds pytest and unittest tests that never run or never assert, such as a second `def test_x` that shadows the first, or an assert after the raising call inside `pytest.raises`.
 - [detect-test-pollution](https://github.com/asottile/detect-test-pollution) - Finds the test that pollutes another: when a test passes alone but fails in the full suite due to side effects of an earlier test, it bisects the pytest test list to identify the culprit.
+- [flake-doctor](https://github.com/ChiragPatankar/flake-doctor) - Finds flaky pytest tests in GitHub Actions history from failures that passed on the same commit, then reruns and bisects them locally.
 - [flakewhy](https://github.com/hamarshehmhmd/flakewhy) - Reruns a pytest suite under repeat, shuffle, timezone and hash-seed variations, confirms why each flaky test flakes, bisects order-dependent failures to the polluting test and prints a one-line repro.
 - [ghostwriter](https://hypothesis.readthedocs.io/en/latest/ghostwriter.html) - Writing tests with Hypothesis frees you from the tedium of deciding on and writing out specific inputs to test.
 - [greenproof](https://github.com/zxyasfas/greenproof) - Checks whether a coding agent's green pytest run was earned, not manufactured by editing the tests. Snapshots the original tests, then reruns the agent's current code against them to see if it still passes.
@@ -286,6 +297,7 @@ Collection of awesome Python resources for testing and generating test data.
 - [pytest-test-observer](https://github.com/shakhov-dmitrii/pytest-test-observer) - A pytest plugin that ships per-test results to ClickHouse for trend analysis, flakiness tracking, and CI observability.
 - [quick-gate-python](https://github.com/hermes-labs-ai/quick-gate-python) - A deterministic CI quality gate that normalizes Ruff, Pyright, and pytest results into one fail-fast decision, attempts bounded auto-repair, and escalates with machine-readable evidence when it can't finish safely. PyPI: `pygate-ci`.
 - [secure-log2test](https://github.com/golikovichev/secure-log2test) - A CLI tool that converts Kibana JSON log exports into runnable pytest regression suites, with Pydantic-based redaction of authorization headers and other secrets at parse time.
+- [skylos](https://github.com/duriantaco/skylos) - A static analysis CLI whose `skylos done` command compares a branch with its base branch, reruns the tests, and fails when tests were deleted or skipped, were left with no asserts, or the code hard codes an answer to pass a test.
 - [teyit](https://github.com/isidentical/teyit) - A static analyzer and a refactoring tool to rewrite your unittest assertions in the right way.
 - [ttsproof](https://github.com/Mormolykos/ttsproof) - Automated failure-mode QA for text-to-speech systems. Structural audio checks, equivalence-aware WER/CER, and ASR-uncertainty quarantine so transcription noise is not reported as a synthesis defect.
 
