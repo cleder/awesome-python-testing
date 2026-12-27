@@ -16,6 +16,7 @@ jobs:
     - uses: actions/checkout@v2
     - uses: sobolevn/misspell-fixer-action@0.1.0
     - uses: peter-evans/create-pull-request@v3
+      if: github.event_name != 'pull_request'
       with:
         token: ${{ secrets.GITHUB_TOKEN }}
         commit-message: 'Fixes by misspell-fixer'
